@@ -2,11 +2,11 @@
 
 Date : 2026-12-26
 
-- MP3 dans `D:\add\Musique` : 2498
-- Sans annee : 79
-- Sans pochette : 4
+- MP3 dans `D:\add\Musique` : 2599
+- Sans annee : 84
+- Sans pochette : 10
 - Artiste « Various Artists » : 0
-- Dossiers : 36
+- Dossiers : 41
 
 ## Fichiers par dossier
 
@@ -18,6 +18,7 @@ Date : 2026-12-26
 | Cookisan | 86 |
 | Negrito Senpai | 79 |
 | Pilier du songs | 74 |
+| FIRST KING | 41 |
 | PLK | 28 |
 | Tiakola | 26 |
 | Ninho | 24 |
@@ -42,35 +43,39 @@ Date : 2026-12-26
 | Maes | 20 |
 | Naps | 20 |
 | Niska | 20 |
+| RICO'S CAMPOS | 20 |
 | SCH | 20 |
 | SDM | 20 |
 | Soolking | 20 |
 | Zola | 20 |
 | Werenoi | 19 |
+| VANO BABY | 17 |
+| KIZZ DANIEL | 16 |
 | Hamza | 15 |
+| SLM | 7 |
 
 ## Fichiers par annee
 
 | Annee | MP3 |
 |---|---|
-| 2008 | 5 |
-| 2009 | 20 |
+| 2008 | 6 |
+| 2009 | 21 |
 | 2010 | 14 |
 | 2011 | 32 |
 | 2012 | 17 |
-| 2013 | 22 |
-| 2014 | 41 |
-| 2015 | 60 |
-| 2016 | 84 |
-| 2017 | 85 |
-| 2018 | 134 |
-| 2019 | 170 |
-| 2020 | 177 |
-| 2021 | 190 |
-| 2022 | 184 |
-| 2023 | 163 |
-| 2024 | 173 |
-| 2025 | 348 |
-| 2026 | 500 |
+| 2013 | 24 |
+| 2014 | 43 |
+| 2015 | 65 |
+| 2016 | 89 |
+| 2017 | 87 |
+| 2018 | 137 |
+| 2019 | 177 |
+| 2020 | 181 |
+| 2021 | 201 |
+| 2022 | 193 |
+| 2023 | 169 |
+| 2024 | 183 |
+| 2025 | 361 |
+| 2026 | 515 |
 
 Liste complete : `catalog/library-local.csv`. Les MP3 eux-memes restent sur le PC.
