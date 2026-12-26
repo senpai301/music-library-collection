@@ -1,0 +1,54 @@
+{
+  "artist": "FIRST KING",
+  "generated": "2026-12-26",
+  "identity": {
+    "stage_name": "First King",
+    "real_name": "Josué Amadji",
+    "country": "Bénin",
+    "birth": "1998-11-05, Sèmè-Kraké / Sèmè-Kpodji",
+    "genres": ["Rap (débuts)", "Afrosounds", "Afropop"],
+    "labels": ["Spiritual Music / Keyzit"],
+    "links": {
+      "youtube": "https://www.youtube.com/@FirstKingOfficiel",
+      "spotify": "https://open.spotify.com/artist/6zG910vXJPTp9RwqcmCGS4",
+      "deezer": "https://www.deezer.com/artist/103107102",
+      "apple_music": "https://music.apple.com/us/artist/first-king/1501550319",
+      "facebook": "https://facebook.com/FirstKingOfficiel/"
+    },
+    "songs_verified": 45,
+    "official_videos_verified": 12,
+    "sources": ["https://fr.wikipedia.org/wiki/First_King", "https://www.youtube.com/@FirstKingOfficiel", "https://www.cauricharts.com/artiste/first-king", "https://kaweru.com/sport-culture/2026/08/29/culture-first-king-devoile-alpha-un-album-de-13-titres-entre-identite-foi-et-collaborations"]
+  },
+  "albums": [
+    {"title": "ALPHA", "type": "album", "year": 2026, "release_date": "2026-08-28", "label": "Spiritual Music / Keyzit", "tracks": 13},
+    {"title": "New Paradise", "type": "EP", "year": 2024, "release_date": "2024-06-21", "label": "Spiritual Music / Keyzit", "tracks": 3},
+    {"title": "Double Trône (avec Fanicko)", "type": "EP", "year": 2025, "release_date": "2025-09-17", "label": "Spiritual Music / Keyzit", "tracks": 5}
+  ],
+  "eps": [],
+  "singles": [
+    {"title": "Tu te prends pour qui ?", "year": 2015, "label": "Dreams Musik"},
+    {"title": "Je veux te mougou", "year": 2016, "label": ""},
+    {"title": "Agba nan bio houégbé", "year": 2018, "label": ""},
+    {"title": "Min Kpo Yekpo", "year": 2019, "label": ""},
+    {"title": "Manyanyan", "year": 2019, "label": ""},
+    {"title": "Noukpo", "year": 2019, "label": ""},
+    {"title": "Alafia", "year": 2019, "label": ""},
+    {"title": "Segbolissa", "year": 2020, "label": ""},
+    {"title": "Kambiô", "year": 2022, "label": ""},
+    {"title": "Bon Choix (feat. Trixia)", "year": 2022, "label": ""},
+    {"title": "Wiwé", "year": 2023, "label": ""},
+    {"title": "Kútônú", "year": 2023, "label": ""},
+    {"title": "Awoyo", "year": 2023, "label": ""},
+    {"title": "Yemanlin", "year": 2024, "label": ""},
+    {"title": "Tôba Tô (feat. Bobo Wê)", "year": 2024, "label": ""},
+    {"title": "Swaga", "year": 2025, "label": ""},
+    {"title": "Fi (ici)", "year": 2025, "label": ""},
+    {"title": "Différent", "year": 2025, "label": ""},
+    {"title": "Tout ira bien (feat. Pépé Oléka)", "year": 2025, "label": ""},
+    {"title": "Demain", "year": 2026, "label": ""}
+  ],
+  "stage_name": "First King",
+  "total_songs_verified": 41,
+  "total_official_videos_verified": 13,
+  "sources": ["https://fr.wikipedia.org/wiki/First_King", "https://www.youtube.com/@FirstKingOfficiel", "https://www.cauricharts.com/artiste/first-king", "https://kaweru.com/sport-culture/2026/08/29/culture-first-king-devoile-alpha-un-album-de-13-titres-entre-identite-foi-et-collaborations"]
+}
