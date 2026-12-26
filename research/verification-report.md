@@ -11,6 +11,8 @@ Mise à jour : 2026-12-26.
 | FIRST KING | Bénin | rap puis afrosounds | élevée | Josué Amadji. Aucun homonyme drill crédible. |
 | SLM | France | rap / pop-rap / RnB | élevée sur le duo, faible sur la ville | Duo de deux frères, actif publiquement 2013-2015. Aucune source ne dit Strasbourg. |
 | RICO'S CAMPOS | Bénin | tradi-moderne / afro-pop | élevée sur la personne | Eric de Campos, Ariya Musica. |
+| BÉBI PHILIP | Côte d'Ivoire | coupé-décalé / afropop | élevée | Bébi Philip, Triomphe Production. Chaîne officielle : https://www.youtube.com/@BebiPhilipofficiel |
+| KÉROZEN | Côte d'Ivoire | coupé-décalé | élevée | Kérozen DJ. Chaîne officielle : https://www.youtube.com/channel/UCopDgkwllT6D-I9lEUSbJsA |
 
 ## Points écartés ou corrigés
 
@@ -21,6 +23,8 @@ Mise à jour : 2026-12-26.
 - RICO'S CAMPOS : le remix « Jogo » de Skales feat. Innoss'B n'est pas crédité à RICO'S CAMPOS.
 - SLM : les homonymes (Montréal, Belgique, San Francisco) sont exclus.
 - Chaînes « - Topic », visualiseurs auto-générés et vidéos de concert ne sont pas comptés comme clips officiels.
+- BÉBI PHILIP : les doublons single/album (Faut Bara, Liberté) sont dédoublonnés au profit de la version album.
+- KÉROZEN : l'album « PUISSANCE 10 » (2023) est le seul album documenté.
 
 ## Vérifications effectuées
 

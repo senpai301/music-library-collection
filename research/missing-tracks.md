@@ -32,3 +32,17 @@
 - Albums 1998-2015 : seuls Silence, Ascension et Sémadjoukpa sont documentés, avec des années contradictoires.
 - Rattachement des profils de streaming homonymes : non certifié.
 - Dates exactes de plusieurs vidéos 2022-2023 : approximatives.
+
+## BÉBI PHILIP
+
+- « Faut Bara » et « Liberté » : doublons single/album (Joie de vivre) dédoublonnés, seule la version album conservée.
+- Dates de sortie de plusieurs singles 2010-2012 : approximatives selon les plateformes.
+- Rattachement des profils de streaming homonymes : non certifié.
+- 27 clips officiels vérifiés ; 77 titres recensés.
+
+## KÉROZEN
+
+- « PUISSANCE 10 » : tracklist complète à confirmer selon les plateformes.
+- Dates de sortie de plusieurs singles 2019-2022 : approximatives.
+- Clips 2016-2018 : chaîne source non vérifiée pour certains.
+- 33 clips officiels vérifiés ; 39 titres recensés.
