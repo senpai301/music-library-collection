@@ -4,9 +4,9 @@ Date : 2026-12-26
 
 ## Totaux
 
-- Chansons et titres recensés : 119
-- Clips et vidéos officiels vérifiés : 79
-- Albums et EP : 17
+- Chansons et titres recensés : 235
+- Clips et vidéos officiels vérifiés : 139
+- Albums et EP : 22
 - Sources listées : 18
 - Fichiers MP3 dans le dépôt public : 0
 
@@ -19,6 +19,8 @@ Date : 2026-12-26
 | FIRST KING | 41 | 13 | 3 |
 | SLM | 7 | 6 | 0 |
 | RICO'S CAMPOS | 27 | 12 | 7 |
+| BÉBI PHILIP | 77 | 27 | 4 |
+| KÉROZEN | 39 | 33 | 1 |
 
 ## Vérifications
 

@@ -1,6 +1,6 @@
 # Music Library Collection
 
-Catalogue musical et médiathèque organisée : VANO BABY, KIZZ DANIEL, FIRST KING, SLM et RICO'S CAMPOS.
+Catalogue musical et médiathèque organisée : VANO BABY, KIZZ DANIEL, FIRST KING, SLM, RICO'S CAMPOS, BÉBI PHILIP et KÉROZEN.
 Recensement des discographies, clips officiels, métadonnées et sources musicales vérifiées.
 
 - Dépôt : https://github.com/senpai301/music-library-collection
@@ -9,7 +9,7 @@ Recensement des discographies, clips officiels, métadonnées et sources musical
 
 ## Objectif
 
-Centraliser dans un dépôt public les informations vérifiées sur cinq artistes :
+Centraliser dans un dépôt public les informations vérifiées sur sept artistes :
 identité, discographie, clips officiels, collaborations et sources.
 La médiathèque audio locale (MP3) reste sur le PC de l'utilisateur et n'est jamais publiée ici.
 
@@ -22,6 +22,8 @@ La médiathèque audio locale (MP3) reste sur le PC de l'utilisateur et n'est ja
 | FIRST KING | Bénin | rap / afrosounds | https://www.youtube.com/@FirstKingOfficiel |
 | SLM | France | rap / pop-rap / RnB | https://www.youtube.com/@SLMOfficiel |
 | RICO'S CAMPOS | Bénin | tradi-moderne / afro-pop | https://www.youtube.com/@ricoscamposofficiel1152 |
+| BÉBI PHILIP | Côte d'Ivoire | coupé-décalé / afropop | https://www.youtube.com/@BebiPhilipofficiel |
+| KÉROZEN | Côte d'Ivoire | coupé-décalé | https://www.youtube.com/channel/UCopDgkwllT6D-I9lEUSbJsA |
 
 ## Chiffres
 
@@ -32,7 +34,9 @@ La médiathèque audio locale (MP3) reste sur le PC de l'utilisateur et n'est ja
 | FIRST KING | 41 | 13 | 3 |
 | SLM | 7 | 6 | 0 |
 | RICO'S CAMPOS | 27 | 12 | 7 |
-| **Total** | **119** | **79** | **17** |
+| BÉBI PHILIP | 77 | 27 | 4 |
+| KÉROZEN | 39 | 33 | 1 |
+| **Total** | **235** | **139** | **22** |
 
 - Fichiers MP3 dans ce dépôt public : 0. Les MP3 restent dans la bibliothèque locale.
 - Titres restants à vérifier : voir `research/missing-tracks.md`.
@@ -44,6 +48,8 @@ La médiathèque audio locale (MP3) reste sur le PC de l'utilisateur et n'est ja
 - FIRST KING : ALPHA (2026), New Paradise EP (2024), Double Trône EP avec Fanicko (2025).
 - SLM : aucun album ni EP identifié.
 - RICO'S CAMPOS : Silence (1998), Gbèmin (1998), Ascension (2000), Sémadjoukpa (2010), L'avenir (2021), Amour finit au tombeau (2021), Yao Yooweee (2025).
+- BÉBI PHILIP : Joie de vivre (2013), On the Track (2020), Le Secret EP (2021), Babi Pop EP (2024).
+- KÉROZEN : PUISSANCE 10 (2023).
 
 ## Organisation des données
 
@@ -99,6 +105,8 @@ Voir `reports/progress.md` et `reports/final-report.md`.
 | FIRST KING | Faite | Faite | Faite |
 | SLM | Partielle (aucun album identifié) | Faite | Identité vérifiée |
 | RICO'S CAMPOS | Partielle (anciens albums incomplets) | Faite | Faite |
+| BÉBI PHILIP | Faite (2 albums, 2 EP, 71 singles) | Faite | Faite |
+| KÉROZEN | Faite (1 album, 28 singles) | Faite | Faite |
 
 ## Licence
 

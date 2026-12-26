@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 
-const ARTISTS = ['vano-baby', 'kizz-daniel', 'first-king', 'slm', 'ricos-campos'];
+const ARTISTS = ['vano-baby', 'kizz-daniel', 'first-king', 'slm', 'ricos-campos', 'bebi-philip', 'kerozen-dj'];
 const REQUIRED = [
   'README.md', 'LICENSE', '.gitignore',
   'catalog/all-artists.json', 'catalog/all-songs.csv', 'catalog/all-official-videos.csv',
@@ -16,7 +16,7 @@ for (const a of ARTISTS) {
   REQUIRED.push('artists/' + a + '/discography.json');
   REQUIRED.push('artists/' + a + '/songs.csv');
   REQUIRED.push('artists/' + a + '/official-videos.csv');
-  if (a === 'slm') REQUIRED.push('artists/slm/artist-identity.json');
+  if (a === 'slm' || a === 'bebi-philip' || a === 'kerozen-dj') REQUIRED.push('artists/' + a + '/artist-identity.json');
 }
 
 let errors = 0;

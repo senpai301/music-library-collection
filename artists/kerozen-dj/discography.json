@@ -1,0 +1,205 @@
+{
+  "artist": "KÉROZEN",
+  "generated": "2026-12-26",
+  "identity": {
+    "stage_name": "Kérozen",
+    "aliases": [
+      "Kérozen DJ",
+      "DJ KEROZEN",
+      "Kerozen Boulevard"
+    ],
+    "real_name": "Yobo Constant Joël",
+    "country": "Côte d'Ivoire",
+    "base": "Abidjan (Yopougon-Siporex)",
+    "roles": [
+      "chanteur",
+      "auteur-compositeur",
+      "interprète"
+    ],
+    "genres": [
+      "Coupé-décalé"
+    ],
+    "labels": [
+      "Emma Dobré Prod",
+      "Wahoo Music",
+      "Universal Music Africa"
+    ],
+    "links": {
+      "youtube": "https://www.youtube.com/channel/UCopDgkwllT6D-I9lEUSbJsA"
+    },
+    "identity_note": "Né le 2 mai 1986. Ancien duo Boulevard DJ (2005). Solo depuis 2016."
+  },
+  "albums": [
+    {
+      "title": "PUISSANCE 10",
+      "year": 2023,
+      "tracks": [
+        "L'amour c'est pour les grands",
+        "Azigbo",
+        "Notre espoir (feat. Magic System)",
+        "Arc de triomphe (feat. Didi B)",
+        "Kalé (feat. Shan'l)",
+        "Ça n'arrive pas qu'aux autres (feat. Didier Awadi)",
+        "La constance (feat. Suspect 95)",
+        "N'aies pas peur",
+        "Méditation",
+        "Emma Dobré"
+      ]
+    }
+  ],
+  "eps": [],
+  "singles": [
+    {
+      "title": "La Danse de la Moto",
+      "year": 2005,
+      "label": "Boulevard DJ"
+    },
+    {
+      "title": "Mon heure a sonné",
+      "year": 2016,
+      "label": "Wahoo Music"
+    },
+    {
+      "title": "Le temps",
+      "year": 2017,
+      "label": ""
+    },
+    {
+      "title": "Marijo",
+      "year": 2017,
+      "label": ""
+    },
+    {
+      "title": "Ça dépend de toi (feat. Serge Beynaud)",
+      "year": 2018,
+      "label": ""
+    },
+    {
+      "title": "Victoire",
+      "year": 2018,
+      "label": ""
+    },
+    {
+      "title": "Nankô (feat. Mr. Leo)",
+      "year": 2019,
+      "label": ""
+    },
+    {
+      "title": "La victoire (feat. Bracket) [Remix]",
+      "year": 2019,
+      "label": ""
+    },
+    {
+      "title": "Tu seras élevé",
+      "year": 2019,
+      "label": ""
+    },
+    {
+      "title": "Dieu sur terre",
+      "year": 2020,
+      "label": "Emma Dobré Prod"
+    },
+    {
+      "title": "Abidjan puissance",
+      "year": 2020,
+      "label": ""
+    },
+    {
+      "title": "L'ÉLU",
+      "year": 2021,
+      "label": ""
+    },
+    {
+      "title": "Marabout",
+      "year": 2021,
+      "label": "Bop De Narr"
+    },
+    {
+      "title": "Dis merci à Dieu (feat. Toofan)",
+      "year": 2021,
+      "label": ""
+    },
+    {
+      "title": "MOTIVATION",
+      "year": 2021,
+      "label": ""
+    },
+    {
+      "title": "LA VOIX AUTORISÉE",
+      "year": 2022,
+      "label": ""
+    },
+    {
+      "title": "Réunion de famille",
+      "year": 2022,
+      "label": ""
+    },
+    {
+      "title": "Allez Dire",
+      "year": 2022,
+      "label": ""
+    },
+    {
+      "title": "C'est Dieu",
+      "year": 2023,
+      "label": ""
+    },
+    {
+      "title": "Les Pros",
+      "year": 2023,
+      "label": ""
+    },
+    {
+      "title": "Tchôkôrôba (feat. Ste Milano)",
+      "year": 2023,
+      "label": ""
+    },
+    {
+      "title": "RONALDO",
+      "year": 2023,
+      "label": "Wahoo Music"
+    },
+    {
+      "title": "Terminator (feat. Koffi Olomidé)",
+      "year": 2023,
+      "label": ""
+    },
+    {
+      "title": "L'Afrique c'est nous",
+      "year": 2023,
+      "label": "Universal Music Africa"
+    },
+    {
+      "title": "On peut relancer",
+      "year": 2024,
+      "label": ""
+    },
+    {
+      "title": "C'EST SON TEMPS",
+      "year": 2025,
+      "label": ""
+    },
+    {
+      "title": "ESPOIR",
+      "year": 2025,
+      "label": ""
+    },
+    {
+      "title": "YESSOUÉ",
+      "year": 2025,
+      "label": "Emma Dobré Prod"
+    },
+    {
+      "title": "Bognan (feat. Pat Sako)",
+      "year": 2026,
+      "label": ""
+    }
+  ],
+  "stage_name": "KÉROZEN",
+  "total_songs_verified": 39,
+  "total_official_videos_verified": 33,
+  "sources": [
+    "https://fr.wikipedia.org/wiki/Kerozen_DJ",
+    "https://www.youtube.com/channel/UCopDgkwllT6D-I9lEUSbJsA"
+  ]
+}

@@ -6,7 +6,11 @@
       "slug": "vano-baby",
       "name": "VANO BABY",
       "country": "Bénin",
-      "genres": ["Hip-Hop/Rap", "Afrosounds", "Afro-beat"],
+      "genres": [
+        "Hip-Hop/Rap",
+        "Afrosounds",
+        "Afro-beat"
+      ],
       "youtube": "https://www.youtube.com/@VANOBABY",
       "songs_verified": 26,
       "official_videos_verified": 34,
@@ -21,7 +25,11 @@
       "slug": "kizz-daniel",
       "name": "KIZZ DANIEL",
       "country": "Nigeria",
-      "genres": ["Afrobeats", "pop", "R&B"],
+      "genres": [
+        "Afrobeats",
+        "pop",
+        "R&B"
+      ],
       "youtube": "https://www.youtube.com/@KizzDanielchannel",
       "songs_verified": 18,
       "official_videos_verified": 14,
@@ -36,7 +44,11 @@
       "slug": "first-king",
       "name": "FIRST KING",
       "country": "Bénin",
-      "genres": ["Rap (débuts)", "Afrosounds", "Afropop"],
+      "genres": [
+        "Rap (débuts)",
+        "Afrosounds",
+        "Afropop"
+      ],
       "youtube": "https://www.youtube.com/@FirstKingOfficiel",
       "songs_verified": 41,
       "official_videos_verified": 13,
@@ -51,7 +63,11 @@
       "slug": "slm",
       "name": "SLM",
       "country": "France",
-      "genres": ["Rap", "pop-rap", "RnB"],
+      "genres": [
+        "Rap",
+        "pop-rap",
+        "RnB"
+      ],
       "youtube": "https://www.youtube.com/@SLMOfficiel",
       "songs_verified": 7,
       "official_videos_verified": 6,
@@ -66,7 +82,11 @@
       "slug": "ricos-campos",
       "name": "RICO'S CAMPOS",
       "country": "Bénin",
-      "genres": ["Musique traditionnelle béninoise", "tradi-moderne", "afro-pop"],
+      "genres": [
+        "Musique traditionnelle béninoise",
+        "tradi-moderne",
+        "afro-pop"
+      ],
       "youtube": "https://www.youtube.com/@ricoscamposofficiel1152",
       "songs_verified": 27,
       "official_videos_verified": 12,
@@ -75,6 +95,42 @@
         "discography": "artists/ricos-campos/discography.json",
         "songs": "artists/ricos-campos/songs.csv",
         "official_videos": "artists/ricos-campos/official-videos.csv"
+      }
+    },
+    {
+      "slug": "bebi-philip",
+      "name": "BÉBI PHILIP",
+      "country": "Côte d'Ivoire",
+      "genres": [
+        "Coupé-décalé",
+        "afropop",
+        "electro/world"
+      ],
+      "youtube": "https://www.youtube.com/@BebiPhilipofficiel",
+      "songs_verified": 79,
+      "official_videos_verified": 27,
+      "albums_verified": 2,
+      "files": {
+        "discography": "artists/bebi-philip/discography.json",
+        "songs": "artists/bebi-philip/songs.csv",
+        "official_videos": "artists/bebi-philip/official-videos.csv"
+      }
+    },
+    {
+      "slug": "kerozen-dj",
+      "name": "KÉROZEN",
+      "country": "Côte d'Ivoire",
+      "genres": [
+        "Coupé-décalé"
+      ],
+      "youtube": "https://www.youtube.com/channel/UCopDgkwllT6D-I9lEUSbJsA",
+      "songs_verified": 39,
+      "official_videos_verified": 33,
+      "albums_verified": 1,
+      "files": {
+        "discography": "artists/kerozen-dj/discography.json",
+        "songs": "artists/kerozen-dj/songs.csv",
+        "official_videos": "artists/kerozen-dj/official-videos.csv"
       }
     }
   ]

@@ -9,6 +9,8 @@ Mise à jour : 2026-12-26.
 | FIRST KING | Faite (1 album, 2 EP, 20 singles, 21 titres d'album) | 13 clips | Faite |
 | SLM | Partielle (7 titres, aucun album) | 6 clips | Identité vérifiée |
 | RICO'S CAMPOS | Partielle (anciens albums incomplets) | 12 clips | Faite sur les sorties récentes |
+| BÉBI PHILIP | Faite (2 albums, 2 EP, 71 singles) | 27 clips | Faite |
+| KÉROZEN | Faite (1 album, 28 singles) | 33 clips | Faite |
 
 ## Journal
 

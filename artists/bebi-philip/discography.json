@@ -1,0 +1,317 @@
+{
+  "artist": "BÉBI PHILIP",
+  "generated": "2026-12-26",
+  "identity": {
+    "stage_name": "Bebi Philip",
+    "aliases": [
+      "Bébi Philip",
+      "Philippe Bebi",
+      "Mister BBP",
+      "BBP",
+      "Kôrô Bebi",
+      "Chevalier de Dieu"
+    ],
+    "real_name": "N'guessan Bebi Philippe Amessan",
+    "country": "Côte d'Ivoire",
+    "base": "Abidjan (Treichville), originaire de Daloa",
+    "roles": [
+      "chanteur",
+      "compositeur",
+      "guitariste",
+      "arrangeur",
+      "producteur"
+    ],
+    "genres": [
+      "Coupé-décalé",
+      "afropop",
+      "electro/world"
+    ],
+    "labels": [
+      "BBP Team Records",
+      "Triomphe Production"
+    ],
+    "links": {
+      "youtube": "https://www.youtube.com/@BebiPhilipofficiel"
+    },
+    "identity_note": "Né le 18 mai 1988. Actif depuis 2007/2009 (Swinguita)."
+  },
+  "albums": [
+    {
+      "title": "Joie de vivre",
+      "year": 2013,
+      "tracks": [
+        "Belle année",
+        "Ouragan de mélodie",
+        "Rejoins moi",
+        "Demain t'appartient",
+        "On s'éclate (feat. Debordo Leekunfa)",
+        "Peace and love",
+        "Tududu",
+        "Faut bara",
+        "Toujours dedans (feat. Mr Kurones)",
+        "Liberté",
+        "Freestyle",
+        "Eléphants",
+        "Bouge pour ton pays",
+        "Meilleurs vœux"
+      ]
+    },
+    {
+      "title": "On the Track",
+      "year": 2020,
+      "tracks": [
+        "Intro",
+        "Samatank (feat. Diaby Mohamed)",
+        "Aminata",
+        "Balance",
+        "Maladie de cœur",
+        "Me yoff (feat. Josey)",
+        "Prophétie",
+        "Chevalier de dieu (acoustic)",
+        "One way Remix (feat. Mix Premier)",
+        "Blô blô",
+        "No limit (feat. DJ Kerozen)",
+        "Piège à souris",
+        "Happy birthday",
+        "La vraie force (acoustic)",
+        "Judas",
+        "L'histoire d'hamidou (Hors-série 2)"
+      ]
+    },
+    {
+      "title": "Le Secret",
+      "year": 2021,
+      "tracks": [
+        "Le Secret",
+        "Baremambara",
+        "Je suis désolé",
+        "Matchingué"
+      ]
+    },
+    {
+      "title": "Babi Pop",
+      "year": 2024,
+      "tracks": [
+        "La main qui parle",
+        "Danse Danse",
+        "Du bruit pour mon coeur",
+        "Tatou"
+      ]
+    }
+  ],
+  "eps": [],
+  "singles": [
+    {
+      "title": "Swinguita",
+      "year": 2009,
+      "label": ""
+    },
+    {
+      "title": "Faut Bara",
+      "year": 2011,
+      "label": ""
+    },
+    {
+      "title": "Liberté",
+      "year": 2011,
+      "label": ""
+    },
+    {
+      "title": "La rue n'est pas une mère (Mon style de zik)",
+      "year": 2013,
+      "label": ""
+    },
+    {
+      "title": "1990 (feat. Les Magnifiques & Vicky de l'Ouest)",
+      "year": 2013,
+      "label": ""
+    },
+    {
+      "title": "Il est merveilleux (feat. DJ Matador)",
+      "year": 2013,
+      "label": ""
+    },
+    {
+      "title": "Koumoulé",
+      "year": 2014,
+      "label": ""
+    },
+    {
+      "title": "Espoir",
+      "year": 2014,
+      "label": ""
+    },
+    {
+      "title": "Balaumba",
+      "year": 2015,
+      "label": ""
+    },
+    {
+      "title": "Balaumba (feat. Eddy Kenzo) [Remix]",
+      "year": 2015,
+      "label": ""
+    },
+    {
+      "title": "Move Dadass",
+      "year": 2015,
+      "label": ""
+    },
+    {
+      "title": "Mama loko",
+      "year": 2015,
+      "label": "Triomphe Production"
+    },
+    {
+      "title": "Cass cass",
+      "year": 2016,
+      "label": ""
+    },
+    {
+      "title": "On va piétiner (feat. Koffi Olomidé)",
+      "year": 2016,
+      "label": ""
+    },
+    {
+      "title": "La vraie force (Style décalétone)",
+      "year": 2016,
+      "label": ""
+    },
+    {
+      "title": "Laisse toi aller (Hors-série)",
+      "year": 2017,
+      "label": ""
+    },
+    {
+      "title": "Zépélé",
+      "year": 2017,
+      "label": ""
+    },
+    {
+      "title": "Chevalier de dieu",
+      "year": 2018,
+      "label": ""
+    },
+    {
+      "title": "Je m'en fous de ça (feat. Observateur)",
+      "year": 2018,
+      "label": ""
+    },
+    {
+      "title": "Ofondéfilé (feat. General Kalash)",
+      "year": 2018,
+      "label": ""
+    },
+    {
+      "title": "Zinawa (feat. Zaga Bambo)",
+      "year": 2019,
+      "label": ""
+    },
+    {
+      "title": "Mon coupé décalé",
+      "year": 2019,
+      "label": ""
+    },
+    {
+      "title": "Azibo",
+      "year": 2019,
+      "label": ""
+    },
+    {
+      "title": "One Way",
+      "year": 2020,
+      "label": ""
+    },
+    {
+      "title": "Faut pas lui donner cadeau",
+      "year": 2020,
+      "label": ""
+    },
+    {
+      "title": "One Way (feat. Mix Premier) [Remix]",
+      "year": 2020,
+      "label": ""
+    },
+    {
+      "title": "Samatank (Version acoustique)",
+      "year": 2020,
+      "label": ""
+    },
+    {
+      "title": "Baremambara (feat. Serge Beynaud)",
+      "year": 2021,
+      "label": ""
+    },
+    {
+      "title": "Bonne Année",
+      "year": 2022,
+      "label": ""
+    },
+    {
+      "title": "Nouvelle du pays (feat. Kevin Chambala)",
+      "year": 2023,
+      "label": ""
+    },
+    {
+      "title": "Comment ne pas te louer",
+      "year": 2023,
+      "label": ""
+    },
+    {
+      "title": "Ambiance CAM TCHIN-TCHIN",
+      "year": 2023,
+      "label": ""
+    },
+    {
+      "title": "Dinguélé (feat. Lady Ponce)",
+      "year": 2023,
+      "label": ""
+    },
+    {
+      "title": "Quand il te donne ça",
+      "year": 2023,
+      "label": ""
+    },
+    {
+      "title": "Faut Bara Remix",
+      "year": 2025,
+      "label": ""
+    },
+    {
+      "title": "Taper Dedans",
+      "year": 2025,
+      "label": ""
+    },
+    {
+      "title": "Bonne Année 2026",
+      "year": 2026,
+      "label": ""
+    },
+    {
+      "title": "Givmi more",
+      "year": 2026,
+      "label": ""
+    },
+    {
+      "title": "Amour en tricycle",
+      "year": 2026,
+      "label": ""
+    },
+    {
+      "title": "Hors Série",
+      "year": 2017,
+      "label": ""
+    },
+    {
+      "title": "L'histoire d'hamidou",
+      "year": 2018,
+      "label": ""
+    }
+  ],
+  "stage_name": "BÉBI PHILIP",
+  "total_songs_verified": 79,
+  "total_official_videos_verified": 27,
+  "sources": [
+    "https://fr.wikipedia.org/wiki/Bebi_Philip",
+    "https://www.youtube.com/@BebiPhilipofficiel/videos"
+  ]
+}
