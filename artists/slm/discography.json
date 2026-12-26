@@ -1,0 +1,38 @@
+{
+  "artist": "SLM",
+  "generated": "2026-12-26",
+  "identity": {
+    "stage_name": "SLM (SLM Officiel)",
+    "type": "Duo",
+    "members": "Deux frères (noms non divulgués)",
+    "country": "France",
+    "city": "Non confirmée (un freestyle mentionne Perpignan)",
+    "genres": ["Rap", "pop-rap", "RnB"],
+    "active": "2013-2015 (période documentée)",
+    "links": {
+      "youtube": "https://www.youtube.com/@SLMOfficiel",
+      "facebook": "https://www.facebook.com/SlmOfficial",
+      "soundcloud": "https://soundcloud.com/slm-officiel-1",
+      "twitter": "https://twitter.com/SLMOfficiel"
+    },
+    "songs_verified": 7,
+    "official_videos_verified": 6,
+    "identity_note": "Aucune source ne confirme un groupe SLM originaire de Strasbourg. Homonymes écartés : SLM (Montréal, Shailah Leann Morris), SLM (Belgique, album Drarrieville), SLM aka Straight Lace Mob (San Francisco), profil Spotify SLM 0TufS9kfBnwDA79yEz4wYr non relié.",
+    "sources": ["https://www.youtube.com/@SLMOfficiel/about", "https://www.facebook.com/SlmOfficial", "https://soundcloud.com/slm-officiel-1"]
+  },
+  "albums": [],
+  "eps": [],
+  "singles": [
+    {"title": "Mon enfant", "year": 2013, "label": ""},
+    {"title": "Son Coeur S'efface", "year": 2014, "label": ""},
+    {"title": "SLM Freestyle #1 - PERPIGNAN", "year": 2014, "label": ""},
+    {"title": "L'Assaut (feat. Anthony Lyricos)", "year": 2015, "label": ""},
+    {"title": "Papa t'es parti", "year": 2015, "label": ""},
+    {"title": "Amour Noir", "year": 2015, "label": ""},
+    {"title": "Tu Es Ma Princesse", "year": "", "label": "SoundCloud officiel"}
+  ],
+  "stage_name": "SLM Officiel",
+  "total_songs_verified": 7,
+  "total_official_videos_verified": 6,
+  "sources": ["https://www.youtube.com/@SLMOfficiel/about", "https://www.facebook.com/SlmOfficial", "https://soundcloud.com/slm-officiel-1"]
+}

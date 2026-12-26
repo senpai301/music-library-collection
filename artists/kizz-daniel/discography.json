@@ -1,0 +1,58 @@
+{
+  "artist": "KIZZ DANIEL",
+  "generated": "2026-12-26",
+  "identity": {
+    "stage_name": "Kizz Daniel",
+    "former_name": "Kiss Daniel",
+    "nicknames": ["Vado", "Vado D'Great"],
+    "real_name": "Oluwatobiloba Daniel Anidugbe",
+    "country": "Nigeria",
+    "birth": "1994-05-01, Abeokuta (État d'Ogun)",
+    "genres": ["Afrobeats", "pop", "R&B"],
+    "labels": ["Flyboy I.N.C", "EMPIRE", "G-Worldwide Entertainment (ancien)"],
+    "links": {
+      "website": "https://kizzdaniel.com/",
+      "youtube": "https://www.youtube.com/@KizzDanielchannel",
+      "youtube_vevo": "https://www.youtube.com/@KissDanielVEVO",
+      "spotify": "https://open.spotify.com/artist/1X6cBGnXpEpN7CmflLKmLV",
+      "apple_music": "https://music.apple.com/us/artist/kizz-daniel/981220084"
+    },
+    "songs_verified": 18,
+    "official_videos_verified": 14,
+    "sources": ["https://en.wikipedia.org/wiki/Kizz_Daniel", "https://kizzdaniel.com/albums", "https://kizzdaniel.com/videos", "https://www.youtube.com/@KissDanielVEVO"]
+  },
+  "albums": [
+    {"title": "New Era", "type": "album", "year": 2016, "release_date": "2016-05-14", "label": "G-Worldwide Entertainment", "tracks": 0},
+    {"title": "No Bad Songz", "type": "album", "year": 2018, "release_date": "2018-11-30", "label": "Flyboy", "tracks": 0},
+    {"title": "King of Love", "type": "album", "year": 2020, "release_date": "2020-06-25", "label": "Flyboy INC / EMPIRE", "tracks": 0},
+    {"title": "Maverick", "type": "album", "year": 2023, "release_date": "2023-07-27", "label": "FlyBoy INC / EMPIRE", "tracks": 0},
+    {"title": "Barnabas", "type": "EP", "year": 2021, "release_date": "2021-11-19", "label": "FlyBoy INC / EMPIRE", "tracks": 7},
+    {"title": "TZA (Thankz Alot)", "type": "EP", "year": 2024, "release_date": "2024-03-11", "label": "FlyBoy INC / EMPIRE", "tracks": 4},
+    {"title": "Uncle K: Lemon Chase", "type": "EP", "year": 2025, "release_date": "2025-05-30", "label": "FlyBoy INC / EMPIRE", "tracks": 7}
+  ],
+  "eps": [],
+  "singles": [
+    {"title": "Police (avec Angelique Kidjo, Johnny Drille)", "year": 2025, "label": "EMPIRE"},
+    {"title": "Double", "year": 2024, "label": "Flyboy INC / EMPIRE"},
+    {"title": "Showa", "year": 2024, "label": "Flyboy INC / EMPIRE"},
+    {"title": "Twe Twe (avec Davido)", "year": 2024, "label": "Flyboy INC / EMPIRE"},
+    {"title": "My G", "year": 2023, "label": "Flyboy INC / EMPIRE"},
+    {"title": "Shu-Peru", "year": 2023, "label": "Flyboy INC / EMPIRE"},
+    {"title": "RTID (Rich Till I Die)", "year": 2023, "label": "Flyboy INC / EMPIRE"},
+    {"title": "Cough (avec EMPIRE)", "year": 2022, "label": "EMPIRE"},
+    {"title": "Buga (avec Tekno)", "year": 2022, "label": "Flyboy INC / EMPIRE"},
+    {"title": "Pour Me Water", "year": 2021, "label": "Flyboy INC / EMPIRE"},
+    {"title": "Lie", "year": 2021, "label": "Flyboy INC / EMPIRE"},
+    {"title": "Nesesari (avec Philkeyz)", "year": 2021, "label": "Flyboy INC / EMPIRE"},
+    {"title": "MADU", "year": 2019, "label": "Flyboy INC / EMPIRE"},
+    {"title": "One Ticket (avec Davido)", "year": 2018, "label": "Flyboy INC"},
+    {"title": "Woju", "year": 2015, "label": "G-Worldwide Entertainment"},
+    {"title": "Yeba", "year": 2017, "label": "G-Worldwide Entertainment"},
+    {"title": "Mama", "year": 2016, "label": "G-Worldwide Entertainment"},
+    {"title": "Jombo", "year": 2016, "label": "G-Worldwide Entertainment"}
+  ],
+  "stage_name": "KizzDanielVEVO / Kizz Daniel",
+  "total_songs_verified": 18,
+  "total_official_videos_verified": 14,
+  "sources": ["https://en.wikipedia.org/wiki/Kizz_Daniel", "https://kizzdaniel.com/albums", "https://kizzdaniel.com/videos", "https://www.youtube.com/@KissDanielVEVO"]
+}
