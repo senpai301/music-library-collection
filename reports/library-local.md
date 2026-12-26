@@ -2,7 +2,7 @@
 
 Date : 2026-12-26
 
-- MP3 dans `D:\add\Musique` : 2599
+- MP3 dans `D:\add\Musique` : 2618
 - Sans annee : 84
 - Sans pochette : 10
 - Artiste « Various Artists » : 0
@@ -20,7 +20,9 @@ Date : 2026-12-26
 | Pilier du songs | 74 |
 | FIRST KING | 41 |
 | PLK | 28 |
+| RICO'S CAMPOS | 27 |
 | Tiakola | 26 |
+| VANO BABY | 26 |
 | Ninho | 24 |
 | La Fève | 21 |
 | Alonzo | 20 |
@@ -43,16 +45,14 @@ Date : 2026-12-26
 | Maes | 20 |
 | Naps | 20 |
 | Niska | 20 |
-| RICO'S CAMPOS | 20 |
 | SCH | 20 |
 | SDM | 20 |
 | Soolking | 20 |
 | Zola | 20 |
 | Werenoi | 19 |
-| VANO BABY | 17 |
-| KIZZ DANIEL | 16 |
+| KIZZ DANIEL | 18 |
 | Hamza | 15 |
-| SLM | 7 |
+| SLM | 8 |
 
 ## Fichiers par annee
 
@@ -67,15 +67,15 @@ Date : 2026-12-26
 | 2014 | 43 |
 | 2015 | 65 |
 | 2016 | 89 |
-| 2017 | 87 |
-| 2018 | 137 |
+| 2017 | 88 |
+| 2018 | 138 |
 | 2019 | 177 |
-| 2020 | 181 |
-| 2021 | 201 |
+| 2020 | 182 |
+| 2021 | 206 |
 | 2022 | 193 |
-| 2023 | 169 |
-| 2024 | 183 |
-| 2025 | 361 |
-| 2026 | 515 |
+| 2023 | 174 |
+| 2024 | 185 |
+| 2025 | 364 |
+| 2026 | 516 |
 
 Liste complete : `catalog/library-local.csv`. Les MP3 eux-memes restent sur le PC.
