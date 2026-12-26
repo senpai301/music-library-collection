@@ -24,6 +24,8 @@ La médiathèque audio locale (MP3) reste sur le PC de l'utilisateur et n'est ja
 | RICO'S CAMPOS | Bénin | tradi-moderne / afro-pop | https://www.youtube.com/@ricoscamposofficiel1152 |
 | BÉBI PHILIP | Côte d'Ivoire | coupé-décalé / afropop | https://www.youtube.com/@BebiPhilipofficiel |
 | KÉROZEN | Côte d'Ivoire | coupé-décalé | https://www.youtube.com/channel/UCopDgkwllT6D-I9lEUSbJsA |
+| TOOFAN | Togo | afropop / coupé-décalé | https://www.youtube.com/@Toofan |
+| TAZEBOY | Non confirmé | rap / afrobeats | https://www.youtube.com/results?search_query=TAZEBOY+Matata |
 
 ## Chiffres
 
@@ -36,7 +38,9 @@ La médiathèque audio locale (MP3) reste sur le PC de l'utilisateur et n'est ja
 | RICO'S CAMPOS | 27 | 12 | 7 |
 | BÉBI PHILIP | 77 | 27 | 4 |
 | KÉROZEN | 39 | 33 | 1 |
-| **Total** | **235** | **139** | **22** |
+| TOOFAN | 1 | 1 | 0 |
+| TAZEBOY | 1 | 1 | 0 |
+| **Total** | **237** | **141** | **22** |
 
 - Fichiers MP3 dans ce dépôt public : 0. Les MP3 restent dans la bibliothèque locale.
 - Titres restants à vérifier : voir `research/missing-tracks.md`.

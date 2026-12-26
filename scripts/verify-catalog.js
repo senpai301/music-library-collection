@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 
-const ARTISTS = ['vano-baby', 'kizz-daniel', 'first-king', 'slm', 'ricos-campos', 'bebi-philip', 'kerozen-dj'];
+const ARTISTS = ['vano-baby', 'kizz-daniel', 'first-king', 'slm', 'ricos-campos', 'bebi-philip', 'kerozen-dj', 'toofan', 'tazeboy'];
 const REQUIRED = [
   'README.md', 'LICENSE', '.gitignore',
   'catalog/all-artists.json', 'catalog/all-songs.csv', 'catalog/all-official-videos.csv',

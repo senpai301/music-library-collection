@@ -1,0 +1,18 @@
+{
+  "artist": "TAZEBOY",
+  "generated": "2026-12-26",
+  "identity": {
+    "stage_name": "Tazeboy",
+    "type": "Solo",
+    "genres": ["Rap", "afrobeats"],
+    "links": {
+      "youtube": "https://www.youtube.com/results?search_query=TAZEBOY+Matata"
+    }
+  },
+  "songs_verified": 1,
+  "official_videos_verified": 1,
+  "tracks": [
+    { "title": "MATATA", "year": 2026, "type": "single", "video_id": "rfd4KYxyKHQ" }
+  ],
+  "note": "Catalogue minimal : seul le titre telecharge (MATATA) est documente."
+}

@@ -132,6 +132,42 @@
         "songs": "artists/kerozen-dj/songs.csv",
         "official_videos": "artists/kerozen-dj/official-videos.csv"
       }
+    },
+    {
+      "slug": "toofan",
+      "name": "TOOFAN",
+      "country": "Togo",
+      "genres": [
+        "Afropop",
+        "coupe-decale"
+      ],
+      "youtube": "https://www.youtube.com/@Toofan",
+      "songs_verified": 1,
+      "official_videos_verified": 1,
+      "albums_verified": 0,
+      "files": {
+        "discography": "artists/toofan/discography.json",
+        "songs": "artists/toofan/songs.csv",
+        "official_videos": "artists/toofan/official-videos.csv"
+      }
+    },
+    {
+      "slug": "tazeboy",
+      "name": "TAZEBOY",
+      "country": "Non confirme",
+      "genres": [
+        "Rap",
+        "afrobeats"
+      ],
+      "youtube": "https://www.youtube.com/results?search_query=TAZEBOY+Matata",
+      "songs_verified": 1,
+      "official_videos_verified": 1,
+      "albums_verified": 0,
+      "files": {
+        "discography": "artists/tazeboy/discography.json",
+        "songs": "artists/tazeboy/songs.csv",
+        "official_videos": "artists/tazeboy/official-videos.csv"
+      }
     }
   ]
 }

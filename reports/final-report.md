@@ -4,8 +4,8 @@ Date : 2026-12-26
 
 ## Totaux
 
-- Chansons et titres recensés : 235
-- Clips et vidéos officiels vérifiés : 139
+- Chansons et titres recensés : 237
+- Clips et vidéos officiels vérifiés : 141
 - Albums et EP : 22
 - Sources listées : 18
 - Fichiers MP3 dans le dépôt public : 0
@@ -21,6 +21,8 @@ Date : 2026-12-26
 | RICO'S CAMPOS | 27 | 12 | 7 |
 | BÉBI PHILIP | 77 | 27 | 4 |
 | KÉROZEN | 39 | 33 | 1 |
+| TOOFAN | 1 | 1 | 0 |
+| TAZEBOY | 1 | 1 | 0 |
 
 ## Vérifications
 

@@ -1,0 +1,19 @@
+{
+  "artist": "TOOFAN",
+  "generated": "2026-12-26",
+  "identity": {
+    "stage_name": "Toofan",
+    "type": "Duo",
+    "country": "Togo",
+    "genres": ["Afropop", "coupe-decale", "afrobeats"],
+    "links": {
+      "youtube": "https://www.youtube.com/@Toofan"
+    }
+  },
+  "songs_verified": 1,
+  "official_videos_verified": 1,
+  "tracks": [
+    { "title": "TERÉ TERÉ", "year": 2016, "type": "single", "video_id": "O9P1g9q1JtM" }
+  ],
+  "note": "Catalogue minimal : seul le titre telecharge (TERÉ TERÉ) est documente. Le titre demande 'Tele' n'a pas ete trouve comme titre distinct ; TERÉ TERÉ est le resultat le plus proche."
+}
