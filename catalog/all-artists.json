@@ -1,0 +1,81 @@
+{
+  "generated": "2026-12-26",
+  "project": "music-library-collection",
+  "artists": [
+    {
+      "slug": "vano-baby",
+      "name": "VANO BABY",
+      "country": "Bénin",
+      "genres": ["Hip-Hop/Rap", "Afrosounds", "Afro-beat"],
+      "youtube": "https://www.youtube.com/@VANOBABY",
+      "songs_verified": 26,
+      "official_videos_verified": 34,
+      "albums_verified": 0,
+      "files": {
+        "discography": "artists/vano-baby/discography.json",
+        "songs": "artists/vano-baby/songs.csv",
+        "official_videos": "artists/vano-baby/official-videos.csv"
+      }
+    },
+    {
+      "slug": "kizz-daniel",
+      "name": "KIZZ DANIEL",
+      "country": "Nigeria",
+      "genres": ["Afrobeats", "pop", "R&B"],
+      "youtube": "https://www.youtube.com/@KizzDanielchannel",
+      "songs_verified": 18,
+      "official_videos_verified": 14,
+      "albums_verified": 7,
+      "files": {
+        "discography": "artists/kizz-daniel/discography.json",
+        "songs": "artists/kizz-daniel/songs.csv",
+        "official_videos": "artists/kizz-daniel/official-videos.csv"
+      }
+    },
+    {
+      "slug": "first-king",
+      "name": "FIRST KING",
+      "country": "Bénin",
+      "genres": ["Rap (débuts)", "Afrosounds", "Afropop"],
+      "youtube": "https://www.youtube.com/@FirstKingOfficiel",
+      "songs_verified": 41,
+      "official_videos_verified": 13,
+      "albums_verified": 3,
+      "files": {
+        "discography": "artists/first-king/discography.json",
+        "songs": "artists/first-king/songs.csv",
+        "official_videos": "artists/first-king/official-videos.csv"
+      }
+    },
+    {
+      "slug": "slm",
+      "name": "SLM",
+      "country": "France",
+      "genres": ["Rap", "pop-rap", "RnB"],
+      "youtube": "https://www.youtube.com/@SLMOfficiel",
+      "songs_verified": 7,
+      "official_videos_verified": 6,
+      "albums_verified": 0,
+      "files": {
+        "discography": "artists/slm/discography.json",
+        "songs": "artists/slm/songs.csv",
+        "official_videos": "artists/slm/official-videos.csv"
+      }
+    },
+    {
+      "slug": "ricos-campos",
+      "name": "RICO'S CAMPOS",
+      "country": "Bénin",
+      "genres": ["Musique traditionnelle béninoise", "tradi-moderne", "afro-pop"],
+      "youtube": "https://www.youtube.com/@ricoscamposofficiel1152",
+      "songs_verified": 27,
+      "official_videos_verified": 12,
+      "albums_verified": 7,
+      "files": {
+        "discography": "artists/ricos-campos/discography.json",
+        "songs": "artists/ricos-campos/songs.csv",
+        "official_videos": "artists/ricos-campos/official-videos.csv"
+      }
+    }
+  ]
+}
