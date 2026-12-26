@@ -1,0 +1,27 @@
+# Fichiers audio et video : jamais dans le depot public
+*.mp3
+*.m4a
+*.flac
+*.wav
+*.ogg
+*.opus
+*.mp4
+*.mkv
+*.webm
+*.mov
+
+# Secrets et configuration locale
+.env
+.env.*
+*.token
+*.key
+*.pem
+secrets/
+
+# Systeme et outils
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
